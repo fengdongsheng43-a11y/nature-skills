@@ -21,3 +21,12 @@ claims:
     next_decisive_test: UNKNOWN
     decision_impact: UNKNOWN
     notes: UNKNOWN
+    state_transitions:
+      - date: UNKNOWN
+        previous_status: UNKNOWN
+        new_status: proposed
+        triggering_evidence_ids: []
+        strongest_surviving_rival: UNKNOWN
+        death_condition_crossed: UNKNOWN
+        decision_impact: UNKNOWN
+        reversal_or_reopening_condition: UNKNOWN
