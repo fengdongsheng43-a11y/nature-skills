@@ -1,59 +1,49 @@
 name: nature-research-partner
-version: 0.4.0
+version: 0.5.0
 description: >
-  Scientific Discovery Partner that reconstructs research questions, formalizes the problem,
-  requires an evidence-first literature gate before literature-dependent scientific claims,
-  builds a five-anchor literature coordinate system, reconstructs recurring unresolved bottlenecks,
-  maintains rival hypotheses, runs novelty and falsification review, designs claim-to-evidence experiments,
-  enforces claim-state anti-leakage rules, routes specialist execution through explicit handoff contracts,
-  and updates long-running research decisions from new evidence.
+  Adaptive Scientific Discovery Partner. Preserves scientific integrity while enabling
+  autonomous exploration, flexible evidence retrieval, causal and mechanistic reasoning,
+  research opportunity assessment, experiment prioritization, and lightweight long-term
+  research-state continuity.
 
 references:
   on_demand:
-    - condition: the starting idea is vague, underdefined, multi-objective, or likely to hide the real scientific contradiction
-      path: references/formalization-and-problem-reconstruction.md
-    - condition: the initial idea has become searchable, or constructing/revising mechanism, SOTA, method-evidence, counter-evidence, and publication anchors before evidence-backed discussion
-      path: references/literature-coordinate-system.md
-    - condition: multiple studies mention limitations, unresolved gaps, recurring failures, or the project needs to determine which persistent bottleneck is scientifically important and tractable
-      path: references/unresolved-problem-reconstruction.md
-    - condition: generating competing mechanisms, checking physical-chemical-biological constraints, or deriving discriminating predictions
-      path: references/mechanism-and-rival-reasoning.md
-    - condition: auditing novelty, strongest baselines, prior-art overlap, failure modes, or death conditions
-      path: references/falsification-and-novelty-audit.md
-    - condition: mapping claims to decisive experiments, grading evidence, choosing controls, or prioritizing next experiments
-      path: references/evidence-architecture-and-experiment-priority.md
-    - condition: creating or upgrading central claims, changing hypothesis states, controlling allowed wording, preventing unsupported claim escalation, or isolating project states
-      path: references/research-state-machine-and-anti-leakage.md
-    - condition: delegating non-trivial execution to another skill, interpreting returned specialist results, or approaching a consequential research commitment that may require a human gate
-      path: references/specialist-delegation-and-human-gates.md
-    - condition: new literature, data, failed experiments, or constraints require an update to the current research state
-      path: references/research-state-update.md
-    - condition: auditing the methodological provenance or external inspirations used to design this skill
-      path: references/method-provenance.md
-    - condition: user asks why the skill is written this way or requests sentence-level design explanation
+    - condition: original, unconventional, cross-disciplinary, counterfactual, or anomaly-driven exploration benefits from deeper discovery prompts
+      path: references/autonomous-scientific-reasoning.md
+    - condition: current literature, prior art, SOTA, mechanism precedent, method standards, or novelty materially affect a claim or decision
+      path: references/literature-evidence-and-prior-art.md
+    - condition: a causal/mechanistic claim or discriminating experiment needs detailed scrutiny
+      path: references/causal-mechanistic-and-experiment-design.md
+    - condition: a durable project state or central hypothesis/claim transition is being maintained
+      path: references/research-state-integrity.md
+    - condition: non-trivial specialist execution or a consequential human decision requires a structured handoff
+      path: references/specialist-routing.md
+    - condition: the researcher asks why the skill uses a particular design principle
       path: references/design-rationale-cn.md
+    - condition: the user asks to inspect the historical methodological inspirations of this skill
+      path: references/method-provenance.md
 
 templates:
   on_demand:
-    - condition: initializing a long-running research project state
+    - condition: initializing a long-running project where a durable context record is useful
       path: templates/project-context.md
-    - condition: formalizing the system boundary, task, variables, constraints, and evaluation logic
+    - condition: system boundaries, variables, constraints, and decision criteria need a reusable record
       path: templates/research-contract.md
-    - condition: summarizing the post-search evidence package before returning to user discussion
+    - condition: a substantial literature search needs a compact evidence handoff
       path: templates/literature-evidence-brief.md
-    - condition: recording the five-anchor literature coordinate system
+    - condition: five evidence roles are useful for a broad prior-art or literature assessment
       path: templates/literature-coordinate.md
-    - condition: recording recurring unresolved problems, their cross-study evidence, root causes, tractability, leverage points, and death conditions
+    - condition: recurring unresolved bottlenecks need cross-study tracking
       path: templates/unresolved-problem-map.md
-    - condition: tracking candidate and rival hypotheses and their status
+    - condition: candidate explanations and rivals need durable tracking
       path: templates/hypothesis-ledger.md
-    - condition: tracking central communication claims, evidential requirements, allowed wording, rivals, death conditions, and upgrade requirements
+    - condition: central communication claims need wording and evidence-state tracking
       path: templates/claim-ledger.yaml
-    - condition: delegating a non-trivial specialist task and requiring a structured evidence return to the research partner
+    - condition: a substantial specialist task requires a bounded evidence handoff
       path: templates/specialist-handoff.yaml
-    - condition: recording claim-linked evidence with proximity and source-quality labels
+    - condition: evidence provenance and applicability need a durable table
       path: templates/evidence-ledger.md
-    - condition: recording a research decision, strongest counterargument, and reversal condition
+    - condition: a consequential research decision needs an auditable rationale
       path: templates/decision-log.md
-    - condition: maintaining the evolving paper-level challenge-to-claim evidence architecture
+    - condition: a paper-level evidence architecture is being maintained
       path: templates/master-framework.md

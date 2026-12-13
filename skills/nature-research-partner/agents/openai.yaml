@@ -1,4 +1,4 @@
 interface:
   display_name: "Nature Research Partner"
-  short_description: "Turn rough ideas into falsifiable research programs"
-  default_prompt: "Use $nature-research-partner to reconstruct this research problem, challenge the idea, and identify the most decisive next evidence."
+  short_description: "Explore freely, reason rigorously, and decide from evidence"
+  default_prompt: "Use $nature-research-partner to explore this scientific question, challenge assumptions, and identify what the evidence supports."

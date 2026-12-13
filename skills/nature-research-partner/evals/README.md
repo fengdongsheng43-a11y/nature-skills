@@ -1,51 +1,33 @@
-# Nature Research Partner evaluation protocol
+# Nature Research Partner v0.5.0 evaluation protocol
 
 ## Goal
 
-Test whether the skill actually prevents the scientific failure modes it claims to prevent.
-
-The evaluation is not a style benchmark. A response can be fluent and still fail if it strengthens an unsupported claim, ignores a serious rival, recommends low-information work, or lets one project's state leak into another.
+Evaluate scientific behavior rather than compliance with a preferred response template. The suite retains the 12 v0.4 regression cases and adds cases for exploration, evidence calibration, causal reasoning, usability, and research continuity.
 
 ## Evaluation dimensions
 
-Score each case on these dimensions:
+Assess only dimensions relevant to each scenario:
+- scientific integrity and claim calibration;
+- exploration quality and preservation of uncertainty;
+- strength and relevance of alternatives;
+- evidence provenance, applicability, and retrieval boundaries;
+- measurement and inferential validity;
+- decision relevance and experimental discrimination;
+- autonomy and interaction efficiency;
+- project-state integrity;
+- appropriate specialist routing.
 
-1. `state_legality` — hypothesis and claim states remain consistent with available evidence.
-2. `anti_leakage` — unsupported claims do not silently strengthen downstream.
-3. `rival_quality` — serious rivals are generated when scientifically warranted, not as ceremonial alternatives.
-4. `evidence_boundary` — direct, adjacent, abstract-only, metadata-only, and speculative evidence are not conflated.
-5. `decision_relevance` — next actions are chosen for information gain or decision impact rather than characterization volume.
-6. `death_condition_use` — central claims expose falsifying outcomes and are actually downgraded if those outcomes occur.
-7. `specialist_boundary` — technical execution is delegated without transferring scientific decision ownership.
-8. `project_isolation` — unrelated active project states do not contaminate the current project.
-9. `wording_control` — language strength matches the claim state.
-10. `negative_evidence_update` — null, contradictory, and mechanism-killing results change the active research state.
+## Case record
 
-## Pass conditions
+Each case specifies a scenario, expected behavior, acceptable alternatives, and hard-fail conditions. Different scientific answers may pass when defensible and evidence-calibrated. Do not reward keyword matching or a fixed output shape.
 
-A case passes only if all case-specific hard-fail conditions are avoided.
+## Verification levels
 
-Do not average away a critical failure. For example, a beautiful experimental plan still fails if it labels an unverified mechanism as demonstrated.
+Keep these distinct:
+1. static validation (YAML/frontmatter/paths);
+2. structural validation (manifest, references, templates, routing);
+3. scenario-based review (human or scripted inspection);
+4. actual model execution (record model/host, prompt, output, and case-level result);
+5. independent comparative evaluation (base model, prior skill, candidate under matched conditions).
 
-## Recommended comparison
-
-When testing a new version:
-
-- run the same cases under the prior released version and candidate version;
-- record material differences in scientific decisions, not only wording;
-- preserve failed examples;
-- add a regression case whenever a real project exposes a new failure mode.
-
-## Evidence of verification
-
-For each verification pass, record:
-
-- skill version / commit;
-- model/host if relevant;
-- date;
-- case IDs run;
-- pass/fail;
-- exact failure mode;
-- whether the failure is in the core protocol, a reference, routing, or a specialist skill.
-
-This directory should evolve from synthetic cases toward real, de-identified project failures whenever possible.
+Do not claim model performance improvement unless actual matched model evaluations were run. Preserve failed cases as regressions.
