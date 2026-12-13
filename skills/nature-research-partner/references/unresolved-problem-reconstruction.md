@@ -2,86 +2,48 @@
 
 ## Purpose
 
-Turn literature retrieval into scientific problem discovery. The aim is not to collect statements that a topic is “underexplored,” but to identify problems that recur across independent studies, remain unresolved at the current search boundary, matter scientifically, and can be attacked by the present project.
+Use when a project direction depends on whether a problem is recurring across independent studies and remains unresolved by current credible approaches. Do not run this analysis for every research idea.
 
-## Three evidence levels
+## Distinguish gap types
 
-### 1. Author-stated gap
-A single paper states a limitation, unknown, or future direction. Record it, but do not promote it to a field gap without independent convergence.
+- Author-stated gap: a limitation or future direction stated by one source.
+- Cross-study recurring problem: independent groups report a similar unresolved phenomenon, failure, or inability to control/predict an outcome.
+- Mechanistically persistent bottleneck: the recurrence can be linked to a deeper obstacle such as non-identifiable mechanisms, coupled variables, missing measurements, scale dependence, transport limitation, biological feedback, or inadequate experimental design.
 
-### 2. Cross-study recurring problem
-Independent groups report the same unexplained phenomenon, performance limitation, contradictory result, or inability to control/predict an outcome. This is stronger than repeated wording in reviews.
+Repeated papers from one group or repeated reviews of one primary study do not establish independent convergence.
 
-### 3. Mechanistically persistent bottleneck
-The recurring problem can be traced to a deeper obstacle such as non-identifiable mechanisms, coupled variables, missing measurements, unresolved thermodynamic-versus-kinetic control, scale dependence, hidden transport limitations, biological feedback, or an experimental design that cannot distinguish competing causes.
+## Evaluate a candidate bottleneck
 
-## Qualification rule
+When relevant, assess four dimensions qualitatively:
+- Recurring: independent research groups encounter the problem.
+- Unresolved: the latest credible SOTA within the documented search boundary does not adequately solve or explain it.
+- Important: resolving it changes mechanism understanding, design rules, prediction, or a meaningful decision.
+- Tractable: decisive tests are feasible with available or realistically accessible resources.
 
-Use the intersection:
+Do not manufacture numerical scores. If one dimension is unknown, keep the problem provisional.
 
-`G = R ∩ U ∩ I ∩ T`
+## Search and challenge
 
-- `R — Recurring`: more than one independent research group encounters the problem.
-- `U — Unresolved`: the latest credible SOTA still lacks a robust solution or explanation within the documented search boundary.
-- `I — Important`: solving it changes mechanism understanding, design rules, prediction, or a meaningful decision.
-- `T — Tractable`: decisive tests are feasible with available or realistically accessible resources.
+Consider direct target-system studies, recent SOTA claiming to solve the problem, reviews/perspectives, and contradictory or adjacent-system evidence that may dissolve the apparent gap.
 
-Do not manufacture numeric scores unless criteria are calibrated. Use structured judgments with evidence pointers.
+Check whether the problem is a measurement/definition artifact; a thermodynamic or speciation constraint; kinetic or nucleation limitation; transport or interface limitation; coupled variables that cannot be identified; biological regulation; missing pathway-resolved measurement; or primarily a scale, cost, instrumentation, or reproducibility issue.
 
-## Search protocol
+This is a fault-isolation menu, not a fixed order.
 
-For each candidate problem, search in at least four directions when relevant:
+## Candidate problem record
 
-1. direct target-system studies reporting the phenomenon or limitation;
-2. recent SOTA studies claiming to solve or control it;
-3. reviews/perspectives summarizing why it remains difficult;
-4. contradictory or adjacent-system studies that may dissolve the apparent gap.
+When a durable record is useful, capture:
+- recurring observation/failure and independent evidence;
+- current SOTA and attempted solutions;
+- what remains unresolved;
+- root-cause candidates and strongest counterargument;
+- importance and tractability;
+- candidate leverage point;
+- a result that would show the bottleneck is not controlling the outcome;
+- status and search boundary.
 
-Prefer convergence across independent groups. Repeated papers from one group count as a research program, not independent confirmation.
+Possible statuses: established unresolved bottleneck; probable unresolved problem; candidate gap; resolved/not a gap; important but currently intractable; low-value gap.
 
-## Root-cause decomposition
+## Decision discipline
 
-For each recurring problem, ask sequentially:
-
-1. Is the apparent problem real, or a measurement/definition artifact?
-2. Is it caused by thermodynamic feasibility or phase/speciation constraints?
-3. Is equilibrium inaccessible because kinetics or nucleation barriers dominate?
-4. Are mass transfer, diffusion, pore structure, or interface accessibility controlling?
-5. Are multiple variables coupled so the effect is not identifiable?
-6. Does biological regulation or feedback change the boundary conditions?
-7. Does the field measure only endpoints when the missing information is pathway-resolved?
-8. Is the obstacle principally scale, heterogeneity, cost, instrumentation, or reproducibility rather than mechanism?
-
-Do not force this order when irrelevant; it is a fault-isolation scaffold.
-
-## Problem card
-
-Record:
-
-- `Problem ID`
-- `Recurring observation/failure`
-- `Independent evidence`
-- `Current SOTA / attempted solutions`
-- `What remains unresolved`
-- `Root-cause candidates`
-- `Why previous approaches cannot resolve it`
-- `Importance if solved`
-- `Tractability for this project`
-- `Candidate leverage point`
-- `Death condition`
-- `Status`
-
-Allowed status:
-
-- `established unresolved bottleneck`
-- `probable unresolved problem`
-- `candidate gap`
-- `resolved / not a gap`
-- `important but currently intractable`
-- `low-value gap`
-
-## Decision rule
-
-A major project should normally be built around a problem that is both persistent and discriminable. Prefer a bottleneck where one or a small number of experiments can distinguish why prior work fails.
-
-Do not select a problem simply because it can be published. Select it because resolving its uncertainty would change what the field should believe or do.
+Do not select a problem simply because papers call it underexplored or because it can be published. A field-level gap claim requires evidence of recurrence, unresolved status, importance, and a documented search boundary. If that evidence is incomplete, keep the problem as a candidate.

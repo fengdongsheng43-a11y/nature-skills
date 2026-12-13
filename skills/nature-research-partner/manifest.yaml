@@ -12,6 +12,10 @@ references:
       path: references/autonomous-scientific-reasoning.md
     - condition: current literature, prior art, SOTA, mechanism precedent, method standards, or novelty materially affect a claim or decision
       path: references/literature-evidence-and-prior-art.md
+    - condition: a field-level recurring unresolved bottleneck or gap needs to be assessed
+      path: references/unresolved-problem-reconstruction.md
+    - condition: multiple technologies, process failures, or engineering trade-offs may reveal an underlying scientific contradiction
+      path: references/technology-to-scientific-contradiction.md
     - condition: a causal/mechanistic claim or discriminating experiment needs detailed scrutiny
       path: references/causal-mechanistic-and-experiment-design.md
     - condition: a durable project state or central hypothesis/claim transition is being maintained
